@@ -4,4 +4,5 @@ working on decompiled src + reconstructed + Visual Studio SLN + license bypass
 no drama 
 
 sumi is ai vibecoded btw😭😭😭😭
-next 2.3.4
+next 2.3.5
+
